@@ -1,0 +1,23 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.Tz=_.x("QqJ8Gd",[_.Er,_.Go]);
+}catch(e){_._DumpException(e)}
+try{
+_.t("QqJ8Gd");
+var WHc;
+_.XHc=function(a,b,c=!1,d,e){d=d||a.oa;if(!_.VHc(a,d))return!1;let f,g;try{g=c?_.Ew(a.Ca,d):null;f=d.createElement("textarea");f.value=b;f.setAttribute("readonly","");_.Im(f,"height",0);d.body.appendChild(f);if(a.Da)f.select();else{const h=d.createRange();h.selectNodeContents(f);a.Aa.getSelection().removeAllRanges();a.Aa.getSelection().addRange(h);f.setSelectionRange(0,b.length)}d.addEventListener("copy",h=>{h.clipboardData.setData("text/plain",b);e&&h.clipboardData.setData(e,b);h.preventDefault()},{once:!0,
+capture:!0});return WHc(a,d)}finally{f&&_.vm(f),g&&_.Dw(g)}};WHc=function(a,b){b=b||a.oa;try{return _.VHc(a,b)?b.execCommand("copy"):!1}catch(c){return!1}};_.VHc=function(a,b){b=b||a.oa;b=b.queryCommandSupported("copy");!b&&a.Ba&&(a.Ba=!0);return b};
+_.Uz=class extends _.Io{static Sa(){return{service:{focus:_.Jw,window:_.Jo}}}constructor(a){super();this.Tl=null;this.oa=a.service.window.getDocument();this.Aa=a.service.window.get();this.Ca=a.service.focus;this.Da=!_.qa()&&!_.Vd.fLa();this.Ba=!1}copy(a,b=!1,c,d){c=c||this.oa;return a?_.XHc(this,a,b,c,d):WHc(this,c)}};_.Xe(_.Tz,_.Uz);
+_.v();
+}catch(e){_._DumpException(e)}
+try{
+_.Khp=_.x("JegcYe",[_.Tz,_.tw]);
+}catch(e){_._DumpException(e)}
+try{
+_.t("JegcYe");
+var Lhp=class extends _.ng{static Sa(){return{service:{clipboard:_.Uz},controller:{pab:{jsname:"yPxcze",ctor:_.uw}}}}constructor(a){super(a.Oa);this.Lv=a.service.clipboard;this.oa=_.Gn(()=>this.Ha("zEXxAd").el());this.pab=a.controller.pab}qe(){const a=this.Ya("jCCvxc");a!=null&&a.el()&&(a.el().disabled=!1)}Aa(){const a=this.oa().innerText;this.Lv.copy(a,!0);_.fw(this.Ha("jCCvxc").el());let b;(b=this.pab)==null||b.show()}Ba(){_.fw(this.oa())}};Lhp.prototype.$wa$A7D85c=function(){return this.Ba};
+Lhp.prototype.$wa$VTVhdd=function(){return this.Aa};Lhp.prototype.$wa$npT2md=function(){return this.qe};_.os(_.Khp,Lhp);
+_.v();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.
